@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ruffly-the-norm.github.io/sitemap.xml
